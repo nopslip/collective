@@ -35,7 +35,7 @@ packages = ["src/collective_board"]
 
 [dependency-groups]
 dev = [
-  "pytest>=8.4,<9",
+  "pytest>=8.4,<10",
   "pytest-timeout>=2.4,<3",
   "ruff>=0.12,<0.14",
 ]
