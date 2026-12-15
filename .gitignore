@@ -1,0 +1,25 @@
+__pycache__/
+.coverage
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+htmlcov/
+*.egg-info/
+
+# Local integration state, credentials and exported boards
+.env
+.env.*
+.codex/
+.claude/
+*.sqlite3
+*.sqlite3-*
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.pem
+*.key
+*.log
